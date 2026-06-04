@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="KubernetesLTI.Core/KubernetesLTI.Core.csproj" />
+  <Project Path="KubernetesLTI.UI/KubernetesLTI.UI.csproj" Id="b2bd6c4c-77bd-45ee-9749-d4182bf07ff6" />
+</Solution>

@@ -1,0 +1,13 @@
+C:\Users\Bernardo\source\repos\KubernetesLTI\KubernetesLTI.Core\bin\Debug\net10.0\kubeconfig.yaml
+C:\Users\Bernardo\source\repos\KubernetesLTI\KubernetesLTI.Core\bin\Debug\net10.0\KubernetesLTI.Core.deps.json
+C:\Users\Bernardo\source\repos\KubernetesLTI\KubernetesLTI.Core\bin\Debug\net10.0\KubernetesLTI.Core.dll
+C:\Users\Bernardo\source\repos\KubernetesLTI\KubernetesLTI.Core\bin\Debug\net10.0\KubernetesLTI.Core.pdb
+C:\Users\Bernardo\source\repos\KubernetesLTI\KubernetesLTI.Core\obj\Debug\net10.0\KubernetesLTI.Core.csproj.AssemblyReference.cache
+C:\Users\Bernardo\source\repos\KubernetesLTI\KubernetesLTI.Core\obj\Debug\net10.0\KubernetesLTI.Core.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Bernardo\source\repos\KubernetesLTI\KubernetesLTI.Core\obj\Debug\net10.0\KubernetesLTI.Core.AssemblyInfoInputs.cache
+C:\Users\Bernardo\source\repos\KubernetesLTI\KubernetesLTI.Core\obj\Debug\net10.0\KubernetesLTI.Core.AssemblyInfo.cs
+C:\Users\Bernardo\source\repos\KubernetesLTI\KubernetesLTI.Core\obj\Debug\net10.0\KubernetesLTI.Core.csproj.CoreCompileInputs.cache
+C:\Users\Bernardo\source\repos\KubernetesLTI\KubernetesLTI.Core\obj\Debug\net10.0\KubernetesLTI.Core.dll
+C:\Users\Bernardo\source\repos\KubernetesLTI\KubernetesLTI.Core\obj\Debug\net10.0\refint\KubernetesLTI.Core.dll
+C:\Users\Bernardo\source\repos\KubernetesLTI\KubernetesLTI.Core\obj\Debug\net10.0\KubernetesLTI.Core.pdb
+C:\Users\Bernardo\source\repos\KubernetesLTI\KubernetesLTI.Core\obj\Debug\net10.0\ref\KubernetesLTI.Core.dll
