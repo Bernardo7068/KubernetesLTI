@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("KubernetesLTI.UI")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+0595a48e252da379debac7918660f70c217071bb")]
 [assembly: System.Reflection.AssemblyProductAttribute("KubernetesLTI.UI")]
 [assembly: System.Reflection.AssemblyTitleAttribute("KubernetesLTI.UI")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

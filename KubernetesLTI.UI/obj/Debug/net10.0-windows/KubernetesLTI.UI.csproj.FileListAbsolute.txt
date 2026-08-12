@@ -22,3 +22,4 @@ C:\Users\Bernardo\source\repos\KubernetesLTI\KubernetesLTI.UI\obj\Debug\net10.0-
 C:\Users\Bernardo\source\repos\KubernetesLTI\KubernetesLTI.UI\obj\Debug\net10.0-windows\KubernetesLTI.UI.pdb
 C:\Users\Bernardo\source\repos\KubernetesLTI\KubernetesLTI.UI\obj\Debug\net10.0-windows\KubernetesLTI.UI.genruntimeconfig.cache
 C:\Users\Bernardo\source\repos\KubernetesLTI\KubernetesLTI.UI\obj\Debug\net10.0-windows\ref\KubernetesLTI.UI.dll
+C:\Users\Bernardo\source\repos\KubernetesLTI\KubernetesLTI.UI\obj\Debug\net10.0-windows\KubernetesLTI.UI.sourcelink.json

@@ -1,0 +1,8 @@
+# Pastas do Visual Studio
+.vs/
+bin/
+obj/
+
+# Arquivos de configurações locais
+*.user
+*.suo

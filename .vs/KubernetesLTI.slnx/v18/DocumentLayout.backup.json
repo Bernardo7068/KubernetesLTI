@@ -3,6 +3,26 @@
   "WorkspaceRootPath": "C:\\Users\\Bernardo\\source\\repos\\KubernetesLTI\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{1716663F-2D3A-26A7-EEE4-04E4EDE8F2B4}|KubernetesLTI.Core\\KubernetesLTI.Core.csproj|c:\\users\\bernardo\\source\\repos\\kuberneteslti\\kuberneteslti.core\\manager\\kubernetesclientmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1716663F-2D3A-26A7-EEE4-04E4EDE8F2B4}|KubernetesLTI.Core\\KubernetesLTI.Core.csproj|solutionrelative:kuberneteslti.core\\manager\\kubernetesclientmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1716663F-2D3A-26A7-EEE4-04E4EDE8F2B4}|KubernetesLTI.Core\\KubernetesLTI.Core.csproj|c:\\users\\bernardo\\source\\repos\\kuberneteslti\\kuberneteslti.core\\exceptions\\kubernetesapiexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1716663F-2D3A-26A7-EEE4-04E4EDE8F2B4}|KubernetesLTI.Core\\KubernetesLTI.Core.csproj|solutionrelative:kuberneteslti.core\\exceptions\\kubernetesapiexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1716663F-2D3A-26A7-EEE4-04E4EDE8F2B4}|KubernetesLTI.Core\\KubernetesLTI.Core.csproj|c:\\users\\bernardo\\source\\repos\\kuberneteslti\\kuberneteslti.core\\services\\dashboardservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1716663F-2D3A-26A7-EEE4-04E4EDE8F2B4}|KubernetesLTI.Core\\KubernetesLTI.Core.csproj|solutionrelative:kuberneteslti.core\\services\\dashboardservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1716663F-2D3A-26A7-EEE4-04E4EDE8F2B4}|KubernetesLTI.Core\\KubernetesLTI.Core.csproj|c:\\users\\bernardo\\source\\repos\\kuberneteslti\\kuberneteslti.core\\services\\namespaceservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1716663F-2D3A-26A7-EEE4-04E4EDE8F2B4}|KubernetesLTI.Core\\KubernetesLTI.Core.csproj|solutionrelative:kuberneteslti.core\\services\\namespaceservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1716663F-2D3A-26A7-EEE4-04E4EDE8F2B4}|KubernetesLTI.Core\\KubernetesLTI.Core.csproj|c:\\users\\bernardo\\source\\repos\\kuberneteslti\\kuberneteslti.core\\models\\namespacemodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1716663F-2D3A-26A7-EEE4-04E4EDE8F2B4}|KubernetesLTI.Core\\KubernetesLTI.Core.csproj|solutionrelative:kuberneteslti.core\\models\\namespacemodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{B2BD6C4C-77BD-45EE-9749-D4182BF07FF6}|KubernetesLTI.UI\\KubernetesLTI.UI.csproj|c:\\users\\bernardo\\source\\repos\\kuberneteslti\\kuberneteslti.ui\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{B2BD6C4C-77BD-45EE-9749-D4182BF07FF6}|KubernetesLTI.UI\\KubernetesLTI.UI.csproj|solutionrelative:kuberneteslti.ui\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
@@ -47,16 +67,8 @@
       "RelativeMoniker": "D:0:0:{1716663F-2D3A-26A7-EEE4-04E4EDE8F2B4}|KubernetesLTI.Core\\KubernetesLTI.Core.csproj|solutionrelative:kuberneteslti.core\\services\\networkservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{1716663F-2D3A-26A7-EEE4-04E4EDE8F2B4}|KubernetesLTI.Core\\KubernetesLTI.Core.csproj|c:\\users\\bernardo\\source\\repos\\kuberneteslti\\kuberneteslti.core\\services\\namespaceservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{1716663F-2D3A-26A7-EEE4-04E4EDE8F2B4}|KubernetesLTI.Core\\KubernetesLTI.Core.csproj|solutionrelative:kuberneteslti.core\\services\\namespaceservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{1716663F-2D3A-26A7-EEE4-04E4EDE8F2B4}|KubernetesLTI.Core\\KubernetesLTI.Core.csproj|c:\\users\\bernardo\\source\\repos\\kuberneteslti\\kuberneteslti.core\\services\\deploymentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{1716663F-2D3A-26A7-EEE4-04E4EDE8F2B4}|KubernetesLTI.Core\\KubernetesLTI.Core.csproj|solutionrelative:kuberneteslti.core\\services\\deploymentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{1716663F-2D3A-26A7-EEE4-04E4EDE8F2B4}|KubernetesLTI.Core\\KubernetesLTI.Core.csproj|c:\\users\\bernardo\\source\\repos\\kuberneteslti\\kuberneteslti.core\\services\\dashboardservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{1716663F-2D3A-26A7-EEE4-04E4EDE8F2B4}|KubernetesLTI.Core\\KubernetesLTI.Core.csproj|solutionrelative:kuberneteslti.core\\services\\dashboardservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{1716663F-2D3A-26A7-EEE4-04E4EDE8F2B4}|KubernetesLTI.Core\\KubernetesLTI.Core.csproj|c:\\users\\bernardo\\source\\repos\\kuberneteslti\\kuberneteslti.core\\models\\servicemodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -71,24 +83,12 @@
       "RelativeMoniker": "D:0:0:{1716663F-2D3A-26A7-EEE4-04E4EDE8F2B4}|KubernetesLTI.Core\\KubernetesLTI.Core.csproj|solutionrelative:kuberneteslti.core\\models\\nodemodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{1716663F-2D3A-26A7-EEE4-04E4EDE8F2B4}|KubernetesLTI.Core\\KubernetesLTI.Core.csproj|c:\\users\\bernardo\\source\\repos\\kuberneteslti\\kuberneteslti.core\\models\\namespacemodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{1716663F-2D3A-26A7-EEE4-04E4EDE8F2B4}|KubernetesLTI.Core\\KubernetesLTI.Core.csproj|solutionrelative:kuberneteslti.core\\models\\namespacemodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{1716663F-2D3A-26A7-EEE4-04E4EDE8F2B4}|KubernetesLTI.Core\\KubernetesLTI.Core.csproj|c:\\users\\bernardo\\source\\repos\\kuberneteslti\\kuberneteslti.core\\models\\deploymentmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{1716663F-2D3A-26A7-EEE4-04E4EDE8F2B4}|KubernetesLTI.Core\\KubernetesLTI.Core.csproj|solutionrelative:kuberneteslti.core\\models\\deploymentmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{1716663F-2D3A-26A7-EEE4-04E4EDE8F2B4}|KubernetesLTI.Core\\KubernetesLTI.Core.csproj|c:\\users\\bernardo\\source\\repos\\kuberneteslti\\kuberneteslti.core\\models\\clusterinfomodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{1716663F-2D3A-26A7-EEE4-04E4EDE8F2B4}|KubernetesLTI.Core\\KubernetesLTI.Core.csproj|solutionrelative:kuberneteslti.core\\models\\clusterinfomodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{1716663F-2D3A-26A7-EEE4-04E4EDE8F2B4}|KubernetesLTI.Core\\KubernetesLTI.Core.csproj|c:\\users\\bernardo\\source\\repos\\kuberneteslti\\kuberneteslti.core\\exceptions\\kubernetesapiexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{1716663F-2D3A-26A7-EEE4-04E4EDE8F2B4}|KubernetesLTI.Core\\KubernetesLTI.Core.csproj|solutionrelative:kuberneteslti.core\\exceptions\\kubernetesapiexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{1716663F-2D3A-26A7-EEE4-04E4EDE8F2B4}|KubernetesLTI.Core\\KubernetesLTI.Core.csproj|c:\\users\\bernardo\\source\\repos\\kuberneteslti\\kuberneteslti.core\\manager\\kubernetesclientmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{1716663F-2D3A-26A7-EEE4-04E4EDE8F2B4}|KubernetesLTI.Core\\KubernetesLTI.Core.csproj|solutionrelative:kuberneteslti.core\\manager\\kubernetesclientmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -98,251 +98,48 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 2,
+          "SelectedChildIndex": 0,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "KubernetesLTI.UI",
-              "DocumentMoniker": "C:\\Users\\Bernardo\\source\\repos\\KubernetesLTI\\KubernetesLTI.UI\\KubernetesLTI.UI.csproj",
-              "RelativeDocumentMoniker": "KubernetesLTI.UI\\KubernetesLTI.UI.csproj",
-              "ToolTip": "C:\\Users\\Bernardo\\source\\repos\\KubernetesLTI\\KubernetesLTI.UI\\KubernetesLTI.UI.csproj",
-              "RelativeToolTip": "KubernetesLTI.UI\\KubernetesLTI.UI.csproj",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2026-06-03T17:57:04.09Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 7,
-              "Title": "PodService.cs",
-              "DocumentMoniker": "C:\\Users\\Bernardo\\source\\repos\\KubernetesLTI\\KubernetesLTI.Core\\Services\\PodService.cs",
-              "RelativeDocumentMoniker": "KubernetesLTI.Core\\Services\\PodService.cs",
-              "ToolTip": "C:\\Users\\Bernardo\\source\\repos\\KubernetesLTI\\KubernetesLTI.Core\\Services\\PodService.cs",
-              "RelativeToolTip": "KubernetesLTI.Core\\Services\\PodService.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-01T22:58:53.536Z"
-            },
-            {
-              "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "Form1.cs",
-              "DocumentMoniker": "C:\\Users\\Bernardo\\source\\repos\\KubernetesLTI\\KubernetesLTI.UI\\Form1.cs",
-              "RelativeDocumentMoniker": "KubernetesLTI.UI\\Form1.cs",
-              "ToolTip": "C:\\Users\\Bernardo\\source\\repos\\KubernetesLTI\\KubernetesLTI.UI\\Form1.cs",
-              "RelativeToolTip": "KubernetesLTI.UI\\Form1.cs",
-              "ViewState": "AgIAAKUBAAAAAAAAAAAtwK0BAAAkAAAAAAAAAA==",
+              "Title": "KubernetesClientManager.cs",
+              "DocumentMoniker": "C:\\Users\\Bernardo\\source\\repos\\KubernetesLTI\\KubernetesLTI.Core\\Manager\\KubernetesClientManager.cs",
+              "RelativeDocumentMoniker": "KubernetesLTI.Core\\Manager\\KubernetesClientManager.cs",
+              "ToolTip": "C:\\Users\\Bernardo\\source\\repos\\KubernetesLTI\\KubernetesLTI.Core\\Manager\\KubernetesClientManager.cs",
+              "RelativeToolTip": "KubernetesLTI.Core\\Manager\\KubernetesClientManager.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAwwCIAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-03T09:53:36.979Z",
+              "WhenOpened": "2026-06-01T22:44:13.304Z",
               "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "Form1.Designer.cs",
-              "DocumentMoniker": "C:\\Users\\Bernardo\\source\\repos\\KubernetesLTI\\KubernetesLTI.UI\\Form1.Designer.cs",
-              "RelativeDocumentMoniker": "KubernetesLTI.UI\\Form1.Designer.cs",
-              "ToolTip": "C:\\Users\\Bernardo\\source\\repos\\KubernetesLTI\\KubernetesLTI.UI\\Form1.Designer.cs",
-              "RelativeToolTip": "KubernetesLTI.UI\\Form1.Designer.cs",
-              "ViewState": "AgIAAJ0AAAAAAAAAAAAIwMMAAAAhAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-03T09:52:48.172Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\Bernardo\\source\\repos\\KubernetesLTI\\KubernetesLTI.UI\\Program.cs",
-              "RelativeDocumentMoniker": "KubernetesLTI.UI\\Program.cs",
-              "ToolTip": "C:\\Users\\Bernardo\\source\\repos\\KubernetesLTI\\KubernetesLTI.UI\\Program.cs",
-              "RelativeToolTip": "KubernetesLTI.UI\\Program.cs",
-              "ViewState": "AgIAAAoAAAAAAAAAAAAgwA4AAAANAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-03T17:57:21.15Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 3,
-              "Title": "LoginForm.cs",
-              "DocumentMoniker": "C:\\Users\\Bernardo\\source\\repos\\KubernetesLTI\\KubernetesLTI.UI\\LoginForm.cs",
-              "RelativeDocumentMoniker": "KubernetesLTI.UI\\LoginForm.cs",
-              "ToolTip": "C:\\Users\\Bernardo\\source\\repos\\KubernetesLTI\\KubernetesLTI.UI\\LoginForm.cs",
-              "RelativeToolTip": "KubernetesLTI.UI\\LoginForm.cs",
-              "ViewState": "AgIAAGkAAAAAAAAAAAAswHIAAAAZAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-03T18:11:24.631Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "kubeconfig.yaml",
-              "DocumentMoniker": "C:\\Users\\Bernardo\\source\\repos\\KubernetesLTI\\KubernetesLTI.Core\\kubeconfig.yaml",
-              "RelativeDocumentMoniker": "KubernetesLTI.Core\\kubeconfig.yaml",
-              "ToolTip": "C:\\Users\\Bernardo\\source\\repos\\KubernetesLTI\\KubernetesLTI.Core\\kubeconfig.yaml",
-              "RelativeToolTip": "KubernetesLTI.Core\\kubeconfig.yaml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAD1CAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003775|",
-              "WhenOpened": "2026-06-01T22:45:14.739Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "LoginForm.Designer.cs",
-              "DocumentMoniker": "C:\\Users\\Bernardo\\source\\repos\\KubernetesLTI\\KubernetesLTI.UI\\LoginForm.Designer.cs",
-              "RelativeDocumentMoniker": "KubernetesLTI.UI\\LoginForm.Designer.cs",
-              "ToolTip": "C:\\Users\\Bernardo\\source\\repos\\KubernetesLTI\\KubernetesLTI.UI\\LoginForm.Designer.cs",
-              "RelativeToolTip": "KubernetesLTI.UI\\LoginForm.Designer.cs",
-              "ViewState": "AgIAAHsAAAAAAAAAAAAswIoAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-03T18:11:36.201Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 8,
-              "Title": "Form1.cs [Projeto]",
-              "DocumentMoniker": "C:\\Users\\Bernardo\\source\\repos\\KubernetesLTI\\KubernetesLTI.UI\\Form1.cs",
-              "RelativeDocumentMoniker": "KubernetesLTI.UI\\Form1.cs",
-              "ToolTip": "C:\\Users\\Bernardo\\source\\repos\\KubernetesLTI\\KubernetesLTI.UI\\Form1.cs [Projeto]",
-              "RelativeToolTip": "KubernetesLTI.UI\\Form1.cs [Projeto]",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-03T09:46:08.082Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 10,
-              "Title": "NetworkService.cs",
-              "DocumentMoniker": "C:\\Users\\Bernardo\\source\\repos\\KubernetesLTI\\KubernetesLTI.Core\\Services\\NetworkService.cs",
-              "RelativeDocumentMoniker": "KubernetesLTI.Core\\Services\\NetworkService.cs",
-              "ToolTip": "C:\\Users\\Bernardo\\source\\repos\\KubernetesLTI\\KubernetesLTI.Core\\Services\\NetworkService.cs",
-              "RelativeToolTip": "KubernetesLTI.Core\\Services\\NetworkService.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-01T22:58:49.281Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 11,
               "Title": "NamespaceService.cs",
               "DocumentMoniker": "C:\\Users\\Bernardo\\source\\repos\\KubernetesLTI\\KubernetesLTI.Core\\Services\\NamespaceService.cs",
               "RelativeDocumentMoniker": "KubernetesLTI.Core\\Services\\NamespaceService.cs",
               "ToolTip": "C:\\Users\\Bernardo\\source\\repos\\KubernetesLTI\\KubernetesLTI.Core\\Services\\NamespaceService.cs",
               "RelativeToolTip": "KubernetesLTI.Core\\Services\\NamespaceService.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAyAAAAAAAAAA==",
+              "ViewState": "AgIAACIAAAAAAAAAAAAgwBoAAAAxAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-06-01T22:58:40.774Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 12,
-              "Title": "DeploymentService.cs",
-              "DocumentMoniker": "C:\\Users\\Bernardo\\source\\repos\\KubernetesLTI\\KubernetesLTI.Core\\Services\\DeploymentService.cs",
-              "RelativeDocumentMoniker": "KubernetesLTI.Core\\Services\\DeploymentService.cs",
-              "ToolTip": "C:\\Users\\Bernardo\\source\\repos\\KubernetesLTI\\KubernetesLTI.Core\\Services\\DeploymentService.cs",
-              "RelativeToolTip": "KubernetesLTI.Core\\Services\\DeploymentService.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-01T22:58:38.364Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 9,
-              "Title": "NodeService.cs",
-              "DocumentMoniker": "C:\\Users\\Bernardo\\source\\repos\\KubernetesLTI\\KubernetesLTI.Core\\Services\\NodeService.cs",
-              "RelativeDocumentMoniker": "KubernetesLTI.Core\\Services\\NodeService.cs",
-              "ToolTip": "C:\\Users\\Bernardo\\source\\repos\\KubernetesLTI\\KubernetesLTI.Core\\Services\\NodeService.cs",
-              "RelativeToolTip": "KubernetesLTI.Core\\Services\\NodeService.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-01T22:58:51.7Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 13,
+              "DocumentIndex": 2,
               "Title": "DashboardService.cs",
               "DocumentMoniker": "C:\\Users\\Bernardo\\source\\repos\\KubernetesLTI\\KubernetesLTI.Core\\Services\\DashboardService.cs",
               "RelativeDocumentMoniker": "KubernetesLTI.Core\\Services\\DashboardService.cs",
               "ToolTip": "C:\\Users\\Bernardo\\source\\repos\\KubernetesLTI\\KubernetesLTI.Core\\Services\\DashboardService.cs",
               "RelativeToolTip": "KubernetesLTI.Core\\Services\\DashboardService.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAADcAAAAAAAAAAAAgwAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-06-01T22:58:34.275Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 14,
-              "Title": "ServiceModel.cs",
-              "DocumentMoniker": "C:\\Users\\Bernardo\\source\\repos\\KubernetesLTI\\KubernetesLTI.Core\\Models\\ServiceModel.cs",
-              "RelativeDocumentMoniker": "KubernetesLTI.Core\\Models\\ServiceModel.cs",
-              "ToolTip": "C:\\Users\\Bernardo\\source\\repos\\KubernetesLTI\\KubernetesLTI.Core\\Models\\ServiceModel.cs",
-              "RelativeToolTip": "KubernetesLTI.Core\\Models\\ServiceModel.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-01T22:58:31.544Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 15,
-              "Title": "PodModel.cs",
-              "DocumentMoniker": "C:\\Users\\Bernardo\\source\\repos\\KubernetesLTI\\KubernetesLTI.Core\\Models\\PodModel.cs",
-              "RelativeDocumentMoniker": "KubernetesLTI.Core\\Models\\PodModel.cs",
-              "ToolTip": "C:\\Users\\Bernardo\\source\\repos\\KubernetesLTI\\KubernetesLTI.Core\\Models\\PodModel.cs",
-              "RelativeToolTip": "KubernetesLTI.Core\\Models\\PodModel.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-01T22:58:31.043Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 16,
-              "Title": "NodeModel.cs",
-              "DocumentMoniker": "C:\\Users\\Bernardo\\source\\repos\\KubernetesLTI\\KubernetesLTI.Core\\Models\\NodeModel.cs",
-              "RelativeDocumentMoniker": "KubernetesLTI.Core\\Models\\NodeModel.cs",
-              "ToolTip": "C:\\Users\\Bernardo\\source\\repos\\KubernetesLTI\\KubernetesLTI.Core\\Models\\NodeModel.cs",
-              "RelativeToolTip": "KubernetesLTI.Core\\Models\\NodeModel.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-01T22:58:30.547Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 17,
-              "Title": "NamespaceModel.cs",
-              "DocumentMoniker": "C:\\Users\\Bernardo\\source\\repos\\KubernetesLTI\\KubernetesLTI.Core\\Models\\NamespaceModel.cs",
-              "RelativeDocumentMoniker": "KubernetesLTI.Core\\Models\\NamespaceModel.cs",
-              "ToolTip": "C:\\Users\\Bernardo\\source\\repos\\KubernetesLTI\\KubernetesLTI.Core\\Models\\NamespaceModel.cs",
-              "RelativeToolTip": "KubernetesLTI.Core\\Models\\NamespaceModel.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-01T22:58:30.043Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 18,
-              "Title": "DeploymentModel.cs",
-              "DocumentMoniker": "C:\\Users\\Bernardo\\source\\repos\\KubernetesLTI\\KubernetesLTI.Core\\Models\\DeploymentModel.cs",
-              "RelativeDocumentMoniker": "KubernetesLTI.Core\\Models\\DeploymentModel.cs",
-              "ToolTip": "C:\\Users\\Bernardo\\source\\repos\\KubernetesLTI\\KubernetesLTI.Core\\Models\\DeploymentModel.cs",
-              "RelativeToolTip": "KubernetesLTI.Core\\Models\\DeploymentModel.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-01T22:58:29.292Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 19,
-              "Title": "ClusterInfoModel.cs",
-              "DocumentMoniker": "C:\\Users\\Bernardo\\source\\repos\\KubernetesLTI\\KubernetesLTI.Core\\Models\\ClusterInfoModel.cs",
-              "RelativeDocumentMoniker": "KubernetesLTI.Core\\Models\\ClusterInfoModel.cs",
-              "ToolTip": "C:\\Users\\Bernardo\\source\\repos\\KubernetesLTI\\KubernetesLTI.Core\\Models\\ClusterInfoModel.cs",
-              "RelativeToolTip": "KubernetesLTI.Core\\Models\\ClusterInfoModel.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-01T22:58:28.099Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 20,
+              "DocumentIndex": 1,
               "Title": "KubernetesApiException.cs",
               "DocumentMoniker": "C:\\Users\\Bernardo\\source\\repos\\KubernetesLTI\\KubernetesLTI.Core\\Exceptions\\KubernetesApiException.cs",
               "RelativeDocumentMoniker": "KubernetesLTI.Core\\Exceptions\\KubernetesApiException.cs",
@@ -354,15 +151,218 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 21,
-              "Title": "KubernetesClientManager.cs",
-              "DocumentMoniker": "C:\\Users\\Bernardo\\source\\repos\\KubernetesLTI\\KubernetesLTI.Core\\Manager\\KubernetesClientManager.cs",
-              "RelativeDocumentMoniker": "KubernetesLTI.Core\\Manager\\KubernetesClientManager.cs",
-              "ToolTip": "C:\\Users\\Bernardo\\source\\repos\\KubernetesLTI\\KubernetesLTI.Core\\Manager\\KubernetesClientManager.cs",
-              "RelativeToolTip": "KubernetesLTI.Core\\Manager\\KubernetesClientManager.cs",
-              "ViewState": "AgIAAAgAAAAAAAAAAAAQwCIAAAABAAAAAAAAAA==",
+              "DocumentIndex": 4,
+              "Title": "NamespaceModel.cs",
+              "DocumentMoniker": "C:\\Users\\Bernardo\\source\\repos\\KubernetesLTI\\KubernetesLTI.Core\\Models\\NamespaceModel.cs",
+              "RelativeDocumentMoniker": "KubernetesLTI.Core\\Models\\NamespaceModel.cs",
+              "ToolTip": "C:\\Users\\Bernardo\\source\\repos\\KubernetesLTI\\KubernetesLTI.Core\\Models\\NamespaceModel.cs",
+              "RelativeToolTip": "KubernetesLTI.Core\\Models\\NamespaceModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-01T22:44:13.304Z"
+              "WhenOpened": "2026-06-01T22:58:30.043Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\Bernardo\\source\\repos\\KubernetesLTI\\KubernetesLTI.UI\\Form1.cs",
+              "RelativeDocumentMoniker": "KubernetesLTI.UI\\Form1.cs",
+              "ToolTip": "C:\\Users\\Bernardo\\source\\repos\\KubernetesLTI\\KubernetesLTI.UI\\Form1.cs",
+              "RelativeToolTip": "KubernetesLTI.UI\\Form1.cs",
+              "ViewState": "AgIAAKwBAAAAAAAAAAAAALYBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-03T09:53:36.979Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "LoginForm.cs",
+              "DocumentMoniker": "C:\\Users\\Bernardo\\source\\repos\\KubernetesLTI\\KubernetesLTI.UI\\LoginForm.cs",
+              "RelativeDocumentMoniker": "KubernetesLTI.UI\\LoginForm.cs",
+              "ToolTip": "C:\\Users\\Bernardo\\source\\repos\\KubernetesLTI\\KubernetesLTI.UI\\LoginForm.cs",
+              "RelativeToolTip": "KubernetesLTI.UI\\LoginForm.cs",
+              "ViewState": "AgIAAGkAAAAAAAAAAAAswHIAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-03T18:11:24.631Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Bernardo\\source\\repos\\KubernetesLTI\\KubernetesLTI.UI\\Program.cs",
+              "RelativeDocumentMoniker": "KubernetesLTI.UI\\Program.cs",
+              "ToolTip": "C:\\Users\\Bernardo\\source\\repos\\KubernetesLTI\\KubernetesLTI.UI\\Program.cs",
+              "RelativeToolTip": "KubernetesLTI.UI\\Program.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAgwA4AAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-03T17:57:21.15Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Form1.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\Bernardo\\source\\repos\\KubernetesLTI\\KubernetesLTI.UI\\Form1.Designer.cs",
+              "RelativeDocumentMoniker": "KubernetesLTI.UI\\Form1.Designer.cs",
+              "ToolTip": "C:\\Users\\Bernardo\\source\\repos\\KubernetesLTI\\KubernetesLTI.UI\\Form1.Designer.cs",
+              "RelativeToolTip": "KubernetesLTI.UI\\Form1.Designer.cs",
+              "ViewState": "AgIAAJ0AAAAAAAAAAAAIwMMAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-03T09:52:48.172Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "PodService.cs",
+              "DocumentMoniker": "C:\\Users\\Bernardo\\source\\repos\\KubernetesLTI\\KubernetesLTI.Core\\Services\\PodService.cs",
+              "RelativeDocumentMoniker": "KubernetesLTI.Core\\Services\\PodService.cs",
+              "ToolTip": "C:\\Users\\Bernardo\\source\\repos\\KubernetesLTI\\KubernetesLTI.Core\\Services\\PodService.cs",
+              "RelativeToolTip": "KubernetesLTI.Core\\Services\\PodService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-01T22:58:53.536Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "KubernetesLTI.UI",
+              "DocumentMoniker": "C:\\Users\\Bernardo\\source\\repos\\KubernetesLTI\\KubernetesLTI.UI\\KubernetesLTI.UI.csproj",
+              "RelativeDocumentMoniker": "KubernetesLTI.UI\\KubernetesLTI.UI.csproj",
+              "ToolTip": "C:\\Users\\Bernardo\\source\\repos\\KubernetesLTI\\KubernetesLTI.UI\\KubernetesLTI.UI.csproj",
+              "RelativeToolTip": "KubernetesLTI.UI\\KubernetesLTI.UI.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-06-03T17:57:04.09Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "kubeconfig.yaml",
+              "DocumentMoniker": "C:\\Users\\Bernardo\\source\\repos\\KubernetesLTI\\KubernetesLTI.Core\\kubeconfig.yaml",
+              "RelativeDocumentMoniker": "KubernetesLTI.Core\\kubeconfig.yaml",
+              "ToolTip": "C:\\Users\\Bernardo\\source\\repos\\KubernetesLTI\\KubernetesLTI.Core\\kubeconfig.yaml",
+              "RelativeToolTip": "KubernetesLTI.Core\\kubeconfig.yaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAD1CAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003775|",
+              "WhenOpened": "2026-06-01T22:45:14.739Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "LoginForm.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\Bernardo\\source\\repos\\KubernetesLTI\\KubernetesLTI.UI\\LoginForm.Designer.cs",
+              "RelativeDocumentMoniker": "KubernetesLTI.UI\\LoginForm.Designer.cs",
+              "ToolTip": "C:\\Users\\Bernardo\\source\\repos\\KubernetesLTI\\KubernetesLTI.UI\\LoginForm.Designer.cs",
+              "RelativeToolTip": "KubernetesLTI.UI\\LoginForm.Designer.cs",
+              "ViewState": "AgIAAHsAAAAAAAAAAAAswIoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-03T18:11:36.201Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Form1.cs [Projeto]",
+              "DocumentMoniker": "C:\\Users\\Bernardo\\source\\repos\\KubernetesLTI\\KubernetesLTI.UI\\Form1.cs",
+              "RelativeDocumentMoniker": "KubernetesLTI.UI\\Form1.cs",
+              "ToolTip": "C:\\Users\\Bernardo\\source\\repos\\KubernetesLTI\\KubernetesLTI.UI\\Form1.cs [Projeto]",
+              "RelativeToolTip": "KubernetesLTI.UI\\Form1.cs [Projeto]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-03T09:46:08.082Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "NetworkService.cs",
+              "DocumentMoniker": "C:\\Users\\Bernardo\\source\\repos\\KubernetesLTI\\KubernetesLTI.Core\\Services\\NetworkService.cs",
+              "RelativeDocumentMoniker": "KubernetesLTI.Core\\Services\\NetworkService.cs",
+              "ToolTip": "C:\\Users\\Bernardo\\source\\repos\\KubernetesLTI\\KubernetesLTI.Core\\Services\\NetworkService.cs",
+              "RelativeToolTip": "KubernetesLTI.Core\\Services\\NetworkService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-01T22:58:49.281Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "DeploymentService.cs",
+              "DocumentMoniker": "C:\\Users\\Bernardo\\source\\repos\\KubernetesLTI\\KubernetesLTI.Core\\Services\\DeploymentService.cs",
+              "RelativeDocumentMoniker": "KubernetesLTI.Core\\Services\\DeploymentService.cs",
+              "ToolTip": "C:\\Users\\Bernardo\\source\\repos\\KubernetesLTI\\KubernetesLTI.Core\\Services\\DeploymentService.cs",
+              "RelativeToolTip": "KubernetesLTI.Core\\Services\\DeploymentService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-01T22:58:38.364Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "NodeService.cs",
+              "DocumentMoniker": "C:\\Users\\Bernardo\\source\\repos\\KubernetesLTI\\KubernetesLTI.Core\\Services\\NodeService.cs",
+              "RelativeDocumentMoniker": "KubernetesLTI.Core\\Services\\NodeService.cs",
+              "ToolTip": "C:\\Users\\Bernardo\\source\\repos\\KubernetesLTI\\KubernetesLTI.Core\\Services\\NodeService.cs",
+              "RelativeToolTip": "KubernetesLTI.Core\\Services\\NodeService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-01T22:58:51.7Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "ServiceModel.cs",
+              "DocumentMoniker": "C:\\Users\\Bernardo\\source\\repos\\KubernetesLTI\\KubernetesLTI.Core\\Models\\ServiceModel.cs",
+              "RelativeDocumentMoniker": "KubernetesLTI.Core\\Models\\ServiceModel.cs",
+              "ToolTip": "C:\\Users\\Bernardo\\source\\repos\\KubernetesLTI\\KubernetesLTI.Core\\Models\\ServiceModel.cs",
+              "RelativeToolTip": "KubernetesLTI.Core\\Models\\ServiceModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-01T22:58:31.544Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "PodModel.cs",
+              "DocumentMoniker": "C:\\Users\\Bernardo\\source\\repos\\KubernetesLTI\\KubernetesLTI.Core\\Models\\PodModel.cs",
+              "RelativeDocumentMoniker": "KubernetesLTI.Core\\Models\\PodModel.cs",
+              "ToolTip": "C:\\Users\\Bernardo\\source\\repos\\KubernetesLTI\\KubernetesLTI.Core\\Models\\PodModel.cs",
+              "RelativeToolTip": "KubernetesLTI.Core\\Models\\PodModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-01T22:58:31.043Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "NodeModel.cs",
+              "DocumentMoniker": "C:\\Users\\Bernardo\\source\\repos\\KubernetesLTI\\KubernetesLTI.Core\\Models\\NodeModel.cs",
+              "RelativeDocumentMoniker": "KubernetesLTI.Core\\Models\\NodeModel.cs",
+              "ToolTip": "C:\\Users\\Bernardo\\source\\repos\\KubernetesLTI\\KubernetesLTI.Core\\Models\\NodeModel.cs",
+              "RelativeToolTip": "KubernetesLTI.Core\\Models\\NodeModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-01T22:58:30.547Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "DeploymentModel.cs",
+              "DocumentMoniker": "C:\\Users\\Bernardo\\source\\repos\\KubernetesLTI\\KubernetesLTI.Core\\Models\\DeploymentModel.cs",
+              "RelativeDocumentMoniker": "KubernetesLTI.Core\\Models\\DeploymentModel.cs",
+              "ToolTip": "C:\\Users\\Bernardo\\source\\repos\\KubernetesLTI\\KubernetesLTI.Core\\Models\\DeploymentModel.cs",
+              "RelativeToolTip": "KubernetesLTI.Core\\Models\\DeploymentModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-01T22:58:29.292Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "ClusterInfoModel.cs",
+              "DocumentMoniker": "C:\\Users\\Bernardo\\source\\repos\\KubernetesLTI\\KubernetesLTI.Core\\Models\\ClusterInfoModel.cs",
+              "RelativeDocumentMoniker": "KubernetesLTI.Core\\Models\\ClusterInfoModel.cs",
+              "ToolTip": "C:\\Users\\Bernardo\\source\\repos\\KubernetesLTI\\KubernetesLTI.Core\\Models\\ClusterInfoModel.cs",
+              "RelativeToolTip": "KubernetesLTI.Core\\Models\\ClusterInfoModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-01T22:58:28.099Z"
             }
           ]
         }

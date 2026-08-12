@@ -3,5 +3,10 @@
     "Id": "dea2717a-25bf-4af8-8191-a73cc11641d7",
     "Name": "cluster1",
     "ConfigFilePath": "C:\\Users\\Bernardo\\source\\repos\\KubernetesLTI\\KubernetesLTI.UI\\bin\\Debug\\net10.0-windows\\Profiles\\dea2717a-25bf-4af8-8191-a73cc11641d7.yaml"
+  },
+  {
+    "Id": "464f85cf-685e-4463-9114-9dcc7a0d6f07",
+    "Name": "clusterlti",
+    "ConfigFilePath": "C:\\Users\\Bernardo\\source\\repos\\KubernetesLTI\\KubernetesLTI.UI\\bin\\Debug\\net10.0-windows\\Profiles\\464f85cf-685e-4463-9114-9dcc7a0d6f07.yaml"
   }
 ]
